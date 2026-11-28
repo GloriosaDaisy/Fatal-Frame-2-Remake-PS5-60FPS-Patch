@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <TitleID>
+        <ID>PPSA32802</ID>
+    </TitleID>
+    <Metadata Title="Fatal Frame II: Crimson Butterfly REMAKE"
+              Name="60 FPS"
+              Note="Changes the two startup values from 30 to 60. The game derives the other table values (and 1/60 frame time) from these each frame."
+              Author="GloriosaDaisy"
+              PatchVer="1.0"
+              AppVer="01.002.002"
+              ImageBase="0x00000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x000523a9" Value="3c"/>
+            <Line Type="bytes" Address="0x000523b5" Value="3c"/>
+        </PatchList>
+    </Metadata>
+</Patch>
