@@ -1,0 +1,23 @@
+<Patch>
+    <TitleID>
+        <ID>PPSA32802</ID>
+    </TitleID>
+    <Metadata Title="Fatal Frame II: Crimson Butterfly REMAKE"
+              Name="60 FPS"
+              Note="60fps gameplay plus realtime cutscenes at 60fps scene tick, normal speed"
+              Author="GloriosaDaisy"
+              PatchVer="1.0"
+              AppVer="01.002.002"
+              ImageBase="0x00000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x000523a9" Value="3c"/>
+            <Line Type="bytes" Address="0x000523b5" Value="3c"/>
+            <Line Type="bytes" Address="0x00c124b2" Value="0f1f440000"/>
+            <Line Type="bytes" Address="0x00c124ba" Value="0f1f440000"/>
+            <Line Type="bytes" Address="0x02a02010" Value="50574c8b9380000000488b43584d8d14828b43084869c0b30100004901c24c89d748c1ef0483e73fc1e7044c8d1dbe2fc2024909fbbf40000000498b034c39d0742a4885c0741a4983c31041f7c30004000074074981eb00040000ffcf75dbeb104d891349c743080100000049837308015f58e9d8884bff57488b8b80000000488b5358488d0c918b53084869d2b30100004801d14889ca48c1ea0483e23fc1e204488d35472fc2024809d6bf4000000048390e74194883c610f7c60004000074074881ee00040000ffcf75e4eb0d48837e080075065fe9145fe2ff5fe9a55ee2ff"/>
+            <Line Type="bytes" Address="0x02827df3" Value="e818a21d00"/>
+            <Line Type="bytes" Address="0x02827e5a" Value="0f8e28a21d00"/>
+        </PatchList>
+    </Metadata>
+</Patch>
