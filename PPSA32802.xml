@@ -16,4 +16,9 @@
 <Line Type="bytes" Address="0x02a02548" Value="41c786f00700008007000041c786f407000038040000e9ed466afd"/>
 <Line Type="bytes" Address="0x000a6c42" Value="e901b99502909090909090909090"/>
 </PatchList></Metadata>
+<Metadata Title="Fatal Frame II: Crimson Butterfly REMAKE" Name="Skip Intro Logos" Note="Skips the intro logos on boot and when returning to the title screen." Author="GloriosaDaisy" PatchVer="1.0" AppVer="01.002.002" ImageBase="0x00000000" AppElf="eboot.bin">
+<PatchList>
+<Line Type="bytes" Address="0x0071af2f" Value="10"/>
+</PatchList>
+</Metadata>
 </Patch>
