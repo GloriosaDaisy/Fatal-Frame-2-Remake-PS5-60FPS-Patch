@@ -11,4 +11,9 @@
 <Line Type="bytes" Address="0x021de610" Value="e9023b820090"/>
 <Line Type="bytes" Address="0x022a752b" Value="e91cad7500909090"/>
 <Line Type="bytes" Address="0x022a75ee" Value="e975ad75009090"/>
-</PatchList></Metadata></Patch>
+</PatchList></Metadata><Metadata Title="Fatal Frame II: Crimson Butterfly REMAKE" Name="1080p" Note="Caps the render resolution to 1920x1080." Author="GloriosaDaisy" PatchVer="1.0" AppVer="01.002.002" ImageBase="0x00000000" AppElf="eboot.bin">
+<PatchList>
+<Line Type="bytes" Address="0x02a02548" Value="41c786f00700008007000041c786f407000038040000e9ed466afd"/>
+<Line Type="bytes" Address="0x000a6c42" Value="e901b99502909090909090909090"/>
+</PatchList></Metadata>
+</Patch>
